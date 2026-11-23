@@ -1819,6 +1819,277 @@
     }
    ],
    "normDb": -5.38
+  },
+  "analogPluck": {
+   "type": "pitched",
+   "release": 0.08,
+   "cents": 0,
+   "licence": "rendered for ScaleForge (two saws through a 4-pole low-pass, no recording) - no licence",
+   "notes": [
+    {
+     "midi": 36,
+     "layers": [
+      {
+       "files": [
+        "keys/analogPluck/36"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "midi": 39,
+     "layers": [
+      {
+       "files": [
+        "keys/analogPluck/39"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "midi": 42,
+     "layers": [
+      {
+       "files": [
+        "keys/analogPluck/42"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "midi": 45,
+     "layers": [
+      {
+       "files": [
+        "keys/analogPluck/45"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "midi": 48,
+     "layers": [
+      {
+       "files": [
+        "keys/analogPluck/48"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "midi": 51,
+     "layers": [
+      {
+       "files": [
+        "keys/analogPluck/51"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "midi": 54,
+     "layers": [
+      {
+       "files": [
+        "keys/analogPluck/54"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "midi": 57,
+     "layers": [
+      {
+       "files": [
+        "keys/analogPluck/57"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "midi": 60,
+     "layers": [
+      {
+       "files": [
+        "keys/analogPluck/60"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "midi": 63,
+     "layers": [
+      {
+       "files": [
+        "keys/analogPluck/63"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "midi": 66,
+     "layers": [
+      {
+       "files": [
+        "keys/analogPluck/66"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "midi": 69,
+     "layers": [
+      {
+       "files": [
+        "keys/analogPluck/69"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "midi": 72,
+     "layers": [
+      {
+       "files": [
+        "keys/analogPluck/72"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "midi": 75,
+     "layers": [
+      {
+       "files": [
+        "keys/analogPluck/75"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "midi": 78,
+     "layers": [
+      {
+       "files": [
+        "keys/analogPluck/78"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "midi": 81,
+     "layers": [
+      {
+       "files": [
+        "keys/analogPluck/81"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "midi": 84,
+     "layers": [
+      {
+       "files": [
+        "keys/analogPluck/84"
+       ],
+       "a": 1
+      }
+     ]
+    }
+   ],
+   "normDb": -7.7
+  },
+  "junoPluck": {
+   "type": "pitched",
+   "release": 0.08,
+   "cents": -11,
+   "licence": "Roland Juno-6 (1982) by publicsamples / modularsamples, public domain (The Unlicense)",
+   "notes": [
+    {
+     "midi": 36,
+     "layers": [
+      {
+       "files": [
+        "keys/junoPluck/36"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "midi": 40,
+     "layers": [
+      {
+       "files": [
+        "keys/junoPluck/40"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "midi": 44,
+     "layers": [
+      {
+       "files": [
+        "keys/junoPluck/44"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "midi": 48,
+     "layers": [
+      {
+       "files": [
+        "keys/junoPluck/48"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "midi": 52,
+     "layers": [
+      {
+       "files": [
+        "keys/junoPluck/52"
+       ],
+       "a": 1
+      }
+     ]
+    },
+    {
+     "midi": 55,
+     "layers": [
+      {
+       "files": [
+        "keys/junoPluck/55"
+       ],
+       "a": 1
+      }
+     ]
+    }
+   ],
+   "normDb": -9.66
   }
  },
  "build": "202611061512"

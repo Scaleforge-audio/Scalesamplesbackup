@@ -447,6 +447,34 @@
       }
      ],
      "normDb": 3.64
+    },
+    "hatFoot": {
+     "layers": [
+      {
+       "files": [
+        "sticks/hatFoot_1_1",
+        "sticks/hatFoot_1_2",
+        "sticks/hatFoot_1_3"
+       ],
+       "a": 0.4159
+      },
+      {
+       "files": [
+        "sticks/hatFoot_2_1",
+        "sticks/hatFoot_2_2",
+        "sticks/hatFoot_2_3"
+       ],
+       "a": 0.7721
+      },
+      {
+       "files": [
+        "sticks/hatFoot_3_1",
+        "sticks/hatFoot_3_2",
+        "sticks/hatFoot_3_3"
+       ],
+       "a": 1.0
+      }
+     ]
     }
    },
    "alias": {
@@ -455,7 +483,7 @@
      "rate": 0.8
     }
    },
-   "licence": "Virtuosity Drums by Versilian Studios / Karoryfer Samples, CC0-1.0"
+   "licence": "Virtuosity Drums by Versilian Studios / Karoryfer Samples; hatFoot and kickDeep: Swirly Drums by Karoryfer Samples, CC0-1.0"
   },
   "perc": {
    "type": "kit",
@@ -841,6 +869,172 @@
       }
      ],
      "normDb": 5.12
+    },
+    "claves": {
+     "layers": [
+      {
+       "files": [
+        "perc/claves_1_1",
+        "perc/claves_1_2"
+       ],
+       "a": 1.0
+      }
+     ]
+    },
+    "bongoHiOpen": {
+     "layers": [
+      {
+       "files": [
+        "perc/bongoHiOpen_1_1",
+        "perc/bongoHiOpen_1_2"
+       ],
+       "a": 0.1138
+      },
+      {
+       "files": [
+        "perc/bongoHiOpen_2_1",
+        "perc/bongoHiOpen_2_2"
+       ],
+       "a": 0.2866
+      },
+      {
+       "files": [
+        "perc/bongoHiOpen_3_1",
+        "perc/bongoHiOpen_3_2"
+       ],
+       "a": 1.0
+      }
+     ]
+    },
+    "bongoHiMute": {
+     "layers": [
+      {
+       "files": [
+        "perc/bongoHiMute_1_1",
+        "perc/bongoHiMute_1_2"
+       ],
+       "a": 0.2788
+      },
+      {
+       "files": [
+        "perc/bongoHiMute_2_1",
+        "perc/bongoHiMute_2_2"
+       ],
+       "a": 0.6145
+      },
+      {
+       "files": [
+        "perc/bongoHiMute_3_1",
+        "perc/bongoHiMute_3_2"
+       ],
+       "a": 1.0
+      }
+     ]
+    },
+    "bongoLoOpen": {
+     "layers": [
+      {
+       "files": [
+        "perc/bongoLoOpen_1_1",
+        "perc/bongoLoOpen_1_2"
+       ],
+       "a": 0.0717
+      },
+      {
+       "files": [
+        "perc/bongoLoOpen_2_1",
+        "perc/bongoLoOpen_2_2"
+       ],
+       "a": 0.3167
+      },
+      {
+       "files": [
+        "perc/bongoLoOpen_3_1",
+        "perc/bongoLoOpen_3_2"
+       ],
+       "a": 1.0
+      }
+     ]
+    },
+    "bongoLoMute": {
+     "layers": [
+      {
+       "files": [
+        "perc/bongoLoMute_1_1",
+        "perc/bongoLoMute_1_2"
+       ],
+       "a": 0.0562
+      },
+      {
+       "files": [
+        "perc/bongoLoMute_2_1",
+        "perc/bongoLoMute_2_2"
+       ],
+       "a": 0.4715
+      },
+      {
+       "files": [
+        "perc/bongoLoMute_3_1",
+        "perc/bongoLoMute_3_2"
+       ],
+       "a": 1.0
+      }
+     ]
+    },
+    "guiroHit": {
+     "layers": [
+      {
+       "files": [
+        "perc/guiroHit_1_1",
+        "perc/guiroHit_1_2"
+       ],
+       "a": 1.0
+      }
+     ]
+    },
+    "guiroFast": {
+     "layers": [
+      {
+       "files": [
+        "perc/guiroFast_1_1"
+       ],
+       "a": 1.0
+      }
+     ]
+    },
+    "guiroLong": {
+     "layers": [
+      {
+       "files": [
+        "perc/guiroLong_1_1"
+       ],
+       "a": 1.0
+      }
+     ]
+    },
+    "shakerFwd": {
+     "lead": 0.044,
+     "layers": [
+      {
+       "files": [
+        "perc/shakerFwd_1_1",
+        "perc/shakerFwd_1_2"
+       ],
+       "a": 1.0
+      }
+     ]
+    },
+    "shakerBack": {
+     "lead": 0.02,
+     "layers": [
+      {
+       "files": [
+        "perc/shakerBack_1_1",
+        "perc/shakerBack_1_2"
+       ],
+       "a": 1.0
+      }
+     ]
     }
    },
    "licence": "FreePats World Percussion (clap, castanets) and VCSL by Versilian Studios (the rest), CC0-1.0"

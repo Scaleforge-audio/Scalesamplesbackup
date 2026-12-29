@@ -1,0 +1,28 @@
+ScaleForge sample sets: sources and licences
+Every set was changed for ScaleForge: a selection of notes and layers, shortened with a fade, levelled, re-encoded as Ogg Vorbis (.ogg) and AAC (.m4a). Most are mono, some are tuned or looped.
+
+ATTRIBUTION REQUIRED
+
+- samples/piano-grand: "Salamander Grand Piano" V3 by Alexander Holm, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+  https://github.com/sfzinstruments/SalamanderGrandPiano . Changed: 19 notes, 3 of 16 velocity layers, shortened with a fade, levelled, re-encoded.
+- samples/guitar-gibson, samples/guitar-gibson-palm: "EG-IPT" by Marco Fiorini, Nicolas Brochec, Joakim Borg and Riccardo Pasini, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://zenodo.org/records/15205644 . Changed: 97 single notes (69 plain, 28 palm muted) of a Gibson SG Standard, mono, shortened with a fade, tuned, levelled, re-encoded.
+- samples/guitar-steel: "Acoustic Guitar (steel)" from FluidR3_GM by Frank Wen, rendered per note by Benjamin Gleitzman, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+  https://github.com/gleitz/midi-js-soundfonts . Changed: MIDI 40-86, mono, faded at 3.16 s, levelled, re-encoded. See also samples/guitar-steel/LICENCE.txt
+
+PUBLIC DOMAIN / CC0 (https://creativecommons.org/publicdomain/zero/1.0/), no attribution required
+
+- samples/ebass: Swagbass by Karoryfer Samples, CC0-1.0 - https://github.com/sfzinstruments/karoryfer.swagbass
+- samples/sticks: Virtuosity Drums by Versilian Studios / Karoryfer Samples, CC0-1.0 - https://github.com/sfzinstruments/virtuosity_drums
+  deep kick and foot hi-hat: Swirly Drums by Karoryfer Samples, CC0-1.0 - https://github.com/sfzinstruments/karoryfer.swirly-drums
+- samples/perc: clap and castanets from FreePats World Percussion, CC0-1.0 - https://freepats.zenvoid.org ; all other pieces from VCSL by Versilian Studios, CC0-1.0 - https://github.com/sgossner/VCSL
+- samples/guitar-nylon: Spanish classical guitar by roberto@zenvoid.org for FreePats, CC0-1.0 - https://freepats.zenvoid.org/Guitar/acoustic-guitar.html
+- samples/guitar-electric: Electric Guitar FSBS (direct) by FreePats, CC0-1.0 - https://github.com/freepats/electric-guitar-FSBS-direct
+- samples/guitar-clean: clean electric guitar by FreePats, CC0-1.0 - https://freepats.zenvoid.org/ElectricGuitar/clean-electric-guitar.html
+- samples/strings, samples/horns/trumpet*, samples/horns/trombone*: VSCO 2 Community Edition by Versilian Studios, CC0-1.0 - https://github.com/sgossner/VSCO-2-CE
+- samples/horns/tenor*: VCSL by Versilian Studios, CC0-1.0 - https://github.com/sgossner/VCSL
+- samples/keys2/fm: Yamaha TX81Z from VCSL by Versilian Studios, CC0-1.0 - https://github.com/sgossner/VCSL
+- samples/synthbass/bassDx7: Synth Bass #2 by FreePats, CC0-1.0 - https://freepats.zenvoid.org/Synthesizer/synth-bass.html
+- samples/synthbass/bassJ4held, samples/keys/j4*: Roland Jupiter-4 by publicsamples, The Unlicense - https://github.com/publicsamples/Roland-Jupiter-4
+- samples/keys/juno*: Roland Juno-6 by publicsamples, The Unlicense - https://github.com/publicsamples/Roland-Juno-6
+- samples/keys/twBubble, samples/keys/analogPluck: synthesized for ScaleForge, no recording

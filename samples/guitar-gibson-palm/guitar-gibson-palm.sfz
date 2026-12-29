@@ -1,0 +1,316 @@
+<global>
+ ampeg_release=0.6
+ cutoff=2600 fil_veltrack=4200 fil_random=150
+ amp_random=1.5 pitch_random=3 offset_random=0
+
+<region>
+ lokey=36 hikey=40 pitch_keycenter=40
+ sample=40s6.ogg
+ tune=10
+ volume=4.5
+
+<region>
+ lokey=36 hikey=40 pitch_keycenter=40
+ sample=41s6.ogg
+ tune=-90
+ volume=4.5
+
+<region>
+ lokey=41 hikey=41 pitch_keycenter=41
+ sample=41s6.ogg
+ tune=10
+ volume=4.5
+
+<region>
+ lokey=41 hikey=41 pitch_keycenter=41
+ sample=40s6.ogg
+ tune=110
+ volume=4.5
+
+<region>
+ lokey=41 hikey=41 pitch_keycenter=41
+ sample=42s6.ogg
+ tune=-90
+ volume=4.5
+
+<region>
+ lokey=42 hikey=42 pitch_keycenter=42
+ sample=42s6.ogg
+ tune=10
+ volume=4.5
+
+<region>
+ lokey=42 hikey=42 pitch_keycenter=42
+ sample=41s6.ogg
+ tune=110
+ volume=4.5
+
+<region>
+ lokey=42 hikey=42 pitch_keycenter=42
+ sample=43s6.ogg
+ tune=-85
+ volume=4.5
+
+<region>
+ lokey=43 hikey=43 pitch_keycenter=43
+ sample=43s6.ogg
+ tune=15
+ volume=4.5
+
+<region>
+ lokey=43 hikey=43 pitch_keycenter=43
+ sample=42s6.ogg
+ tune=110
+ volume=4.5
+
+<region>
+ lokey=43 hikey=43 pitch_keycenter=43
+ sample=44s6.ogg
+ tune=-84
+ volume=4.5
+
+<region>
+ lokey=44 hikey=44 pitch_keycenter=44
+ sample=44s6.ogg
+ tune=16
+ volume=4.5
+
+<region>
+ lokey=44 hikey=44 pitch_keycenter=44
+ sample=43s6.ogg
+ tune=115
+ volume=4.5
+
+<region>
+ lokey=44 hikey=44 pitch_keycenter=44
+ sample=45s6.ogg
+ tune=-86
+ volume=4.5
+
+<region>
+ lokey=45 hikey=45 pitch_keycenter=45
+ sample=45s5.ogg
+ tune=2
+ volume=4.5
+
+<region>
+ lokey=45 hikey=45 pitch_keycenter=45
+ sample=45s6.ogg
+ tune=14
+ volume=4.5
+
+<region>
+ lokey=45 hikey=45 pitch_keycenter=45
+ sample=46s5.ogg
+ tune=-90
+ volume=4.5
+
+<region>
+ lokey=46 hikey=46 pitch_keycenter=46
+ sample=46s5.ogg
+ tune=10
+ volume=4.5
+
+<region>
+ lokey=46 hikey=46 pitch_keycenter=46
+ sample=46s6.ogg
+ tune=12
+ volume=4.5
+
+<region>
+ lokey=46 hikey=46 pitch_keycenter=46
+ sample=45s5.ogg
+ tune=102
+ volume=4.5
+
+<region>
+ lokey=47 hikey=47 pitch_keycenter=47
+ sample=47s5.ogg
+ tune=27
+ volume=4.5
+
+<region>
+ lokey=47 hikey=47 pitch_keycenter=47
+ sample=47s6.ogg
+ tune=11
+ volume=4.5
+
+<region>
+ lokey=47 hikey=47 pitch_keycenter=47
+ sample=46s5.ogg
+ tune=110
+ volume=4.5
+
+<region>
+ lokey=48 hikey=48 pitch_keycenter=48
+ sample=48s5.ogg
+ tune=11
+ volume=4.5
+
+<region>
+ lokey=48 hikey=48 pitch_keycenter=48
+ sample=48s6.ogg
+ tune=10
+ volume=4.5
+
+<region>
+ lokey=48 hikey=48 pitch_keycenter=48
+ sample=47s5.ogg
+ tune=127
+ volume=4.5
+
+<region>
+ lokey=49 hikey=49 pitch_keycenter=49
+ sample=49s5.ogg
+ tune=10
+ volume=4.6
+
+<region>
+ lokey=49 hikey=49 pitch_keycenter=49
+ sample=49s6.ogg
+ tune=14
+ volume=4.5
+
+<region>
+ lokey=49 hikey=49 pitch_keycenter=49
+ sample=48s5.ogg
+ tune=111
+ volume=4.5
+
+<region>
+ lokey=50 hikey=50 pitch_keycenter=50
+ sample=50s4.ogg
+ tune=-6
+ volume=4.5
+
+<region>
+ lokey=50 hikey=50 pitch_keycenter=50
+ sample=50s5.ogg
+ tune=12
+ volume=4.5
+
+<region>
+ lokey=50 hikey=50 pitch_keycenter=50
+ sample=51s4.ogg
+ tune=-74
+ volume=4.5
+
+<region>
+ lokey=51 hikey=51 pitch_keycenter=51
+ sample=51s4.ogg
+ tune=26
+ volume=4.5
+
+<region>
+ lokey=51 hikey=51 pitch_keycenter=51
+ sample=51s5.ogg
+ tune=12
+ volume=4.5
+
+<region>
+ lokey=51 hikey=51 pitch_keycenter=51
+ sample=50s4.ogg
+ tune=94
+ volume=4.5
+
+<region>
+ lokey=52 hikey=52 pitch_keycenter=52
+ sample=52s4.ogg
+ tune=6
+ volume=4.5
+
+<region>
+ lokey=52 hikey=52 pitch_keycenter=52
+ sample=52s5.ogg
+ tune=9
+ volume=4.5
+
+<region>
+ lokey=52 hikey=52 pitch_keycenter=52
+ sample=51s4.ogg
+ tune=126
+ volume=4.5
+
+<region>
+ lokey=53 hikey=53 pitch_keycenter=53
+ sample=53s4.ogg
+ tune=10
+ volume=4.5
+
+<region>
+ lokey=53 hikey=53 pitch_keycenter=53
+ sample=53s5.ogg
+ tune=12
+ volume=4.5
+
+<region>
+ lokey=53 hikey=53 pitch_keycenter=53
+ sample=52s4.ogg
+ tune=106
+ volume=4.5
+
+<region>
+ lokey=54 hikey=54 pitch_keycenter=54
+ sample=54s4.ogg
+ tune=7
+ volume=4.5
+
+<region>
+ lokey=54 hikey=54 pitch_keycenter=54
+ sample=54s5.ogg
+ tune=11
+ volume=5.9
+
+<region>
+ lokey=54 hikey=54 pitch_keycenter=54
+ sample=53s4.ogg
+ tune=110
+ volume=4.5
+
+<region>
+ lokey=55 hikey=55 pitch_keycenter=55
+ sample=55s4.ogg
+ tune=8
+ volume=4.5
+
+<region>
+ lokey=55 hikey=55 pitch_keycenter=55
+ sample=54s4.ogg
+ tune=107
+ volume=4.5
+
+<region>
+ lokey=55 hikey=55 pitch_keycenter=55
+ sample=56s4.ogg
+ tune=-93
+ volume=4.5
+
+<region>
+ lokey=56 hikey=56 pitch_keycenter=56
+ sample=56s4.ogg
+ tune=7
+ volume=4.5
+
+<region>
+ lokey=56 hikey=56 pitch_keycenter=56
+ sample=55s4.ogg
+ tune=108
+ volume=4.5
+
+<region>
+ lokey=56 hikey=56 pitch_keycenter=56
+ sample=57s4.ogg
+ tune=-98
+ volume=4.5
+
+<region>
+ lokey=57 hikey=57 pitch_keycenter=57
+ sample=57s4.ogg
+ tune=2
+ volume=4.5
+
+<region>
+ lokey=57 hikey=57 pitch_keycenter=57
+ sample=56s4.ogg
+ tune=107
+ volume=4.5

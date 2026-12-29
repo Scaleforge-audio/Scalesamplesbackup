@@ -1,0 +1,6 @@
+Steel-string acoustic guitar (guitar-steel/)
+Source: FluidR3_GM.sf2, "Acoustic Guitar (steel)", by Frank Wen,
+rendered per note by Benjamin Gleitzman: https://github.com/gleitz/midi-js-soundfonts (FluidR3_GM/acoustic_guitar_steel-mp3)
+Licence: Creative Commons Attribution 3.0 (https://creativecommons.org/licenses/by/3.0/)
+Changes for ScaleForge: MIDI 40-86, mixed to mono, faded out at 2.9-3.16 s, gain-matched (EBU R128),
+re-encoded as Ogg Vorbis and AAC (.m4a).
